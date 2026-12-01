@@ -1,4 +1,4 @@
-# Mi lista de pendientes git status
+# Pendientes del proyecto version B
 - Aprender Git
 - Crear mi cuenta de GitHub
 - Tarea a medias (borrador)
