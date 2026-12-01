@@ -1,1 +1,1 @@
-# Notas de la rama final
+# Notas finales del proyecto
