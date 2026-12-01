@@ -1,1 +1,1 @@
-# Notas finales de Git
+# Notas de la rama secundaria
